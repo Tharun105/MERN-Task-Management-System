@@ -1,0 +1,374 @@
+# TASKFLOW – CODEZERO ACTIVITY DOCUMENTATION
+
+**Project:** TaskFlow – MERN Stack Task Management System
+
+**Technology:** MongoDB, Express.js, React.js, Node.js
+
+---
+
+## ACTIVITY 1: BACKEND ARCHITECTURE ANALYSIS
+
+**Tool Used:** CodeZero AI IDE
+
+**Objective:**
+
+To understand the existing backend architecture, database models, authentication mechanism, API routes, and CRUD operations.
+
+**Prompt:**
+
+Analyzed the existing TaskFlow backend repository and requested CodeZero to explain the folder structure, User and Task models, registration, login, JWT authentication, protected routes, CRUD APIs, and possible improvements.
+
+**Work Performed:**
+
+- Analyzed backend folder structure.
+- Reviewed User and Task models.
+- Understood registration and login.
+- Reviewed JWT authentication middleware.
+- Examined Create, Read, Update, and Delete operations.
+- Identified possible security and code-quality improvements.
+
+**Independent Verification:**
+
+Compared CodeZero's explanation with the actual source code and tested backend API functionality using Postman.
+
+**Outcome:**
+
+Obtained a structured understanding of the backend architecture and identified areas for improvement.
+
+**Code Modification:**
+
+No files were modified during this activity.
+
+**Evidence:**
+
+Screenshot of CodeZero backend analysis response.
+
+**Status:** Completed
+
+---
+
+## ACTIVITY 2: REACT FRONTEND DEVELOPMENT
+
+**Tool Used:** CodeZero AI IDE
+
+**Technology Used:** React.js, JavaScript, Axios, React Router DOM, CSS
+
+**Objective:**
+
+To develop a responsive and user-friendly React frontend for the existing TaskFlow backend and integrate the frontend with the backend APIs.
+
+**Prompt:**
+
+Requested CodeZero to build a complete React frontend for TaskFlow with user registration, login, JWT authentication, protected routes, dashboard, and task management functionality.
+
+The prompt instructed CodeZero to use the existing backend APIs without modifying backend files.
+
+**Work Performed:**
+
+- Inspected the existing Vite React frontend project.
+- Verified that Axios and React Router DOM were already installed.
+- Prepared an implementation plan using CodeZero.
+- Submitted the plan for review and received approval.
+- Divided frontend development into three phases:
+  1. Authentication and application shell.
+  2. Task management and CRUD components.
+  3. Responsive styling and frontend verification.
+- Implemented an Axios client for backend API communication.
+- Implemented session-based authentication using JWT.
+- Configured Bearer token authentication through an Axios request interceptor.
+- Developed login and registration pages.
+- Implemented authentication context and protected dashboard routing.
+- Developed a responsive task dashboard.
+- Implemented task creation, editing, and deletion functionality.
+- Added loading indicators, success messages, empty states, and error feedback.
+- Kept all backend files unchanged.
+
+**API Endpoints Used in Frontend:**
+
+- POST /api/auth/register – User registration.
+- POST /api/auth/login – User login.
+- GET /api/tasks – Retrieve tasks.
+- POST /api/tasks – Create a task.
+- PUT /api/tasks/:id – Update a task.
+- DELETE /api/tasks/:id – Delete a task.
+
+**Independent Verification:**
+
+- Reviewed the implementation plan and approved it.
+- Checked the frontend implementation report.
+- ESLint completed successfully.
+- Production build completed successfully.
+- Confirmed that backend files were not modified.
+- Live API integration testing against the running backend is still pending.
+
+**Outcome:**
+
+Successfully implemented the React frontend for TaskFlow using CodeZero. The frontend includes authentication, protected navigation, and task management functionality.
+
+**Code Modification:**
+
+Frontend files were created and modified using CodeZero. No backend files were changed.
+
+**Evidence:**
+
+- Screenshot of CodeZero frontend implementation plan.
+- Screenshot showing plan approval.
+- Screenshot of completed authentication and routing task.
+- Screenshot of completed task management implementation.
+- Screenshot of successful ESLint verification.
+- Screenshot of successful production build.
+- Screenshots of live frontend and API integration testing (to be added).
+
+**Status:** Frontend Implementation Completed – Live API Integration Testing Pending.
+
+---
+
+## ACTIVITY 3: FRONTEND CODE REVIEW AND QUALITY ANALYSIS
+
+**Tool Used:** CodeZero AI IDE
+
+**Technology Used:** React.js, JavaScript, Axios, React Router DOM, CSS
+
+**Objective:**
+
+To review the completed TaskFlow frontend, identify potential errors, evaluate code quality, and find opportunities to improve security, usability, accessibility, and maintainability.
+
+**Prompt:**
+
+Requested CodeZero to perform a detailed review of the existing frontend source code, including React components, Axios API client, authentication context, routing, and task management functionality.
+
+CodeZero was instructed to identify potential issues and provide recommendations without modifying any files.
+
+**Work Performed:**
+
+- Reviewed the React components and frontend architecture.
+- Analyzed Axios API request and error-handling mechanisms.
+- Reviewed JWT authentication and protected routes.
+- Examined login, registration, and task form validation.
+- Checked for unnecessary code, duplicate logic, and unused imports.
+- Reviewed responsive design and accessibility.
+- Identified potential security concerns.
+- Evaluated task loading and empty-state handling.
+- Examined date handling and API URL configuration.
+- Categorized findings according to their priority.
+
+**Key Findings:**
+
+**High-priority findings:**
+
+1. Failed task-list requests could incorrectly display the empty task state.
+2. Invalid or expired JWT tokens did not automatically clear the frontend session.
+3. The backend API URL was hardcoded to localhost.
+4. Task due dates could shift by one day in certain time zones.
+
+**Medium-priority findings:**
+
+1. Whitespace-only names and task titles were not properly validated.
+2. Authentication tokens stored in sessionStorage remain accessible to JavaScript.
+3. The dashboard did not provide a retry action after task-loading failures.
+4. Some secondary text colors had insufficient contrast.
+
+**Low-priority findings:**
+
+1. Some error-handling and form logic was duplicated.
+2. The dashboard brand link caused a full page reload.
+3. React Strict Mode could trigger duplicate initial task requests during development.
+
+**Independent Verification:**
+
+- Reviewed the findings provided by CodeZero.
+- ESLint completed successfully.
+- Production build completed successfully.
+- No unused imports were identified.
+- Confirmed that no files were modified during the review.
+- Live API integration and browser accessibility testing were not performed.
+
+**Outcome:**
+
+Obtained a detailed frontend code-quality report and identified 11 potential improvements involving error handling, authentication, API configuration, date handling, validation, accessibility, and maintainability.
+
+**Code Modification:**
+
+No files were modified during the initial review.
+
+**Evidence:**
+
+- Screenshot of CodeZero frontend code review.
+- Screenshot of identified high-, medium-, and low-priority findings.
+- Screenshot of successful ESLint verification.
+- Screenshot of successful production build.
+
+**Next Improvement Phase:**
+
+Implement and independently verify the approved high-priority recommendations, including improved API error handling, JWT session management, configurable API URLs, and date handling.
+
+**Status:** Initial Code Review Completed – Recommended Improvements Pending.
+
+---
+
+## ACTIVITY 4: FRONTEND TESTING AND DEBUGGING
+
+**Tool Used:** CodeZero AI IDE
+
+**Technology Used:** React.js, Vitest, React Testing Library, JavaScript, Axios
+
+**Objective:**
+
+To establish a testing framework for the TaskFlow React frontend, identify application errors, test important user interactions, and improve frontend reliability.
+
+**Prompt:**
+
+Requested CodeZero to inspect the existing React frontend and prepare a testing plan covering authentication, protected routes, dashboard loading, task CRUD operations, form validation, API errors, and expired JWT behavior.
+
+CodeZero was instructed to inspect the existing testing setup and recommend a suitable testing framework before making changes.
+
+**Work Performed:**
+
+- Inspected the existing frontend testing configuration.
+- Identified that no testing framework or test script was configured.
+- Reviewed the existing Vite, React, and ESLint dependencies.
+- Evaluated a suitable testing approach for the React application.
+- Received a recommendation to use Vitest with React Testing Library and user-event.
+- Prepared a testing implementation plan with CodeZero.
+
+**Proposed Testing Areas:**
+
+1. Login and registration validation.
+2. Authentication state and protected route redirects.
+3. Dashboard loading, empty, and error states.
+4. Task creation, editing, and deletion.
+5. API failure and unauthorized response handling.
+6. Expired JWT token behavior.
+
+**Independent Verification:**
+
+Reviewed CodeZero's testing recommendation and checked that the proposed test cases cover the main frontend functionality.
+
+No test framework has been installed, no files have been modified, and no tests have been executed at this stage.
+
+**Outcome:**
+
+Identified the absence of a frontend testing framework and prepared a testing strategy using Vitest and React Testing Library.
+
+**Code Modification:**
+
+No files modified during the initial testing-plan preparation.
+
+**Evidence:**
+
+- Screenshot of CodeZero testing setup analysis.
+- Screenshot of the recommended testing framework.
+- Screenshot of the proposed testing plan.
+- Test execution results and screenshots to be added after implementation.
+
+**Status:** Testing Plan Prepared – Awaiting Approval and Implementation.
+
+---
+
+## ACTIVITY 5: FINAL PROJECT VERIFICATION AND DOCUMENTATION
+
+**Tool Used:** CodeZero AI IDE
+
+**Technology Used:** MERN Stack, React.js, Node.js, Express.js, MongoDB, Git, GitHub
+
+**Objective:**
+
+To perform final project verification, review the completed application, prepare project documentation, and organize the source code for GitHub submission.
+
+**Planned Work:**
+
+- Review the complete TaskFlow project structure.
+- Verify frontend and backend configuration.
+- Check the application setup instructions.
+- Review environment variable configuration.
+- Verify that sensitive information is excluded from version control.
+- Prepare a comprehensive README.md file.
+- Document the technologies and tools used.
+- Document the backend API endpoints.
+- Include project architecture and installation instructions.
+- Organize screenshots and project demonstration evidence.
+- Review the GitHub repository before submission.
+
+**Planned Independent Verification:**
+
+- Run backend and frontend separately.
+- Verify database connectivity.
+- Test registration and login.
+- Test authenticated task operations.
+- Run frontend lint and production build.
+- Execute the configured frontend test suite.
+- Check Git repository contents and ensure `.env` and `node_modules` are excluded.
+- Verify README setup instructions.
+
+**Expected Outcome:**
+
+A well-documented TaskFlow MERN stack application with organized source code, testing evidence, setup instructions, and a GitHub repository suitable for internship assessment submission.
+
+**Code Modification:**
+
+Any required documentation or frontend improvements will be performed only after reviewing the proposed changes. Backend changes will be avoided unless necessary and explicitly approved.
+
+**Evidence:**
+
+- Screenshot of the final TaskFlow application.
+- Screenshot of successful testing results.
+- Screenshot of the GitHub repository.
+- Screenshot of the README documentation.
+- Screenshot of the final project structure.
+
+**Status:** Pending – Planned for Final Project Verification.
+
+---
+
+## OVERALL PROJECT SUMMARY
+
+TaskFlow is a MERN stack Task Management System developed using MongoDB, Express.js, React.js, and Node.js.
+
+The application provides user registration, login, JWT-based authentication, protected routes, and task management operations, including creating, viewing, updating, and deleting tasks.
+
+**Backend Development:**
+
+- Developed REST API endpoints using Express.js.
+- Integrated MongoDB using Mongoose.
+- Implemented User and Task database models.
+- Added password hashing using bcryptjs.
+- Implemented JWT authentication.
+- Developed protected task CRUD operations.
+- Tested backend APIs using Postman.
+
+**Frontend Development:**
+
+- Created a React application using Vite.
+- Developed login and registration pages.
+- Implemented session-based authentication.
+- Configured Axios for backend API communication.
+- Added protected dashboard routing.
+- Developed a responsive task dashboard.
+- Implemented task creation, editing, and deletion.
+- Added loading indicators and error/success feedback.
+
+**CodeZero AI IDE Activities:**
+
+1. Backend Architecture Analysis – Completed.
+2. React Frontend Development – Implementation completed; live API integration testing pending.
+3. Frontend Code Review and Quality Analysis – Initial review completed; improvements pending.
+4. Frontend Testing and Debugging – Testing plan prepared; implementation pending.
+5. Final Project Verification and Documentation – Planned.
+
+**Development and Verification Tools:**
+
+- Visual Studio Code
+- CodeZero AI IDE
+- Postman
+- MongoDB Compass
+- Git
+- GitHub
+- Node.js and npm
+
+**Current Project Status:**
+
+The backend CRUD operations have been tested successfully using Postman. The frontend implementation has passed ESLint and production-build checks. Further work is required to complete live frontend-backend integration testing, implement automated frontend tests, address identified code-quality improvements, and prepare final submission documentation.
+
+**Final Note:**
+
+All five activities will be documented with their actual prompts, work performed, independent verification, outcomes, and screenshot evidence. Only activities that have been completed and verified will be marked as Completed.
